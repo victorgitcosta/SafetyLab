@@ -14,6 +14,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/CreditsScene.unity
     guid: 06fc5b2c1c0fdbd4f974a827bf77e35c
+  - enabled: 1
+    path: Assets/Scenes/ResultScreen.unity
+    guid: c7c06ff3fd2588a46b6db531d327a85a
+  - enabled: 1
+    path: Assets/Scenes/Options.unity
+    guid: 82b3afe85eeea3b41a7c9672d85d190e
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: d623a96cb46beb74ba4f95e34e25d439, type: 2}
