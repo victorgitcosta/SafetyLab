@@ -16,7 +16,7 @@ public class CollectibleItem: MonoBehaviour
             ? gameObject.name : itemName;
 
         GameResultData.AddItem(collectedName);
-
+        ObjectiveManager.Instance?.AddProgress(ObjectiveType.Collectible);
         gameObject.SetActive(false);
     }
 }
